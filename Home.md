@@ -27,4 +27,4 @@ com.asm.analysis
     CodeSuggest     base interface for suggest available next inputs.
 ```
 
-We're add more informations here.
+We're going to add more informations here.
