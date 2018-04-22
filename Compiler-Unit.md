@@ -1,3 +1,5 @@
+ **DO NOT USE THIS API WITHOUT ANY PERMISSION**
+<br>
 It contains 3 project now.
   - apkBuilder
   - apkBuildingTest
