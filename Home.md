@@ -1,7 +1,7 @@
 The powerful IDE on your mobile.<br>
 **ASM [Android Studio Mobile]**<p>
 
-_**ASM IS CURRENT DEVELOPING AND NOT STAYBLE**_
+_**ASM IS CURRENT DEVELOPING AND NOT STABLE**_
 
 ASM is built for Android platform, so almost classes require Android API.
 Exist ASM apis are:
